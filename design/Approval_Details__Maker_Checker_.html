@@ -1,0 +1,405 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Approval Details (REQ-5510) — FinCore Enterprise Banking</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="95d6a74b7d56ae4b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sidebar': '#111827',
+        'on-sidebar': '#F9FAFB',
+        'sidebar-muted': '#9CA3AF',
+        'sidebar-active': '#1F2937',
+        'emerald': '#10B981',
+        'on-emerald': '#022C22',
+        'teal': '#0D9488',
+        'on-teal': '#1D1D1D',
+        'teal-container': '#CCFBF1',
+        'on-teal-container': '#115E59',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#92400E',
+        'light-primary': '#047857',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#065F46',
+        'light-on-primary-container': '#D1FAE5',
+        'light-secondary': '#0F766E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCFBF1',
+        'light-on-secondary-container': '#115E59',
+        'light-tertiary': '#111827',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1F2937',
+        'light-on-tertiary-container': '#F3F4F6',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#111827',
+        'light-surface': '#F5F7FA',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9FAFB',
+        'light-surface-container': '#F3F4F6',
+        'light-surface-container-high': '#E5E7EB',
+        'light-surface-container-highest': '#D1D5DB',
+        'light-on-surface': '#111827',
+        'light-surface-variant': '#E5E7EB',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#E5E7EB',
+        'light-inverse-surface': '#111827',
+        'light-inverse-on-surface': '#F9FAFB',
+        'light-inverse-primary': '#34D399',
+        'dark-primary': '#34D399',
+        'dark-on-primary': '#022C22',
+        'dark-primary-container': '#065F46',
+        'dark-on-primary-container': '#D1FAE5',
+        'dark-secondary': '#2DD4BF',
+        'dark-on-secondary': '#042F2E',
+        'dark-secondary-container': '#115E59',
+        'dark-on-secondary-container': '#CCFBF1',
+        'dark-tertiary': '#9CA3AF',
+        'dark-on-tertiary': '#111827',
+        'dark-tertiary-container': '#1F2937',
+        'dark-on-tertiary-container': '#F3F4F6',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B0F19',
+        'dark-on-background': '#F9FAFB',
+        'dark-surface': '#0B0F19',
+        'dark-surface-dim': '#111827',
+        'dark-surface-bright': '#1F2937',
+        'dark-surface-container-lowest': '#111827',
+        'dark-surface-container-low': '#161E2E',
+        'dark-surface-container': '#1F2937',
+        'dark-surface-container-high': '#374151',
+        'dark-surface-container-highest': '#4B5563',
+        'dark-on-surface': '#F9FAFB',
+        'dark-surface-variant': '#374151',
+        'dark-on-surface-variant': '#A5ACB6',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#374151',
+        'dark-inverse-surface': '#F9FAFB',
+        'dark-inverse-on-surface': '#111827',
+        'dark-inverse-primary': '#047857',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '36px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex bg-light-surface">
+
+    <!-- Persistent Midnight Navy Sidebar -->
+    <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 min-h-screen bg-sidebar text-on-sidebar justify-between">
+      <div class="flex flex-col gap-gutter-lg p-gutter-md">
+        <div class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs">
+          <div class="w-9 h-9 rounded bg-emerald text-on-emerald flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance</span>
+          </div>
+          <div>
+            <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-sidebar leading-none">FINCORE</p>
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-sidebar-muted mt-gutter-xs">Enterprise Ops</p>
+          </div>
+        </div>
+
+        <nav aria-label="Primary navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../main-dashboard/MainDashboard.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar">
+            <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span><span data-design-text-token="label-lg" class="font-body text-label-lg">Overview</span></span>
+          </a>
+          <a href="../pending-approvals/PendingApprovals.html" aria-current="page" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded bg-sidebar-active text-on-sidebar border-l-2 border-emerald">
+            <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg text-emerald" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span><span data-design-text-token="label-lg" class="font-body text-label-lg">Approvals &amp; Requests</span></span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm px-gutter-xs rounded-full bg-emerald text-on-emerald tabular-nums">14</span>
+          </a>
+          <a href="../risk-investigation/RiskInvestigation.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar">
+            <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">shield</span><span data-design-text-token="label-lg" class="font-body text-label-lg">Transaction Risk</span></span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm px-gutter-xs rounded-full bg-light-error text-light-on-error tabular-nums">5</span>
+          </a>
+          <a href="../reconciliation-jobs/ReconciliationJobs.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar">
+            <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">sync_alt</span><span data-design-text-token="label-lg" class="font-body text-label-lg">Reconciliation</span></span>
+          </a>
+          <a href="../scheduled-payments/ScheduledPayments.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar">
+            <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">schedule_send</span><span data-design-text-token="label-lg" class="font-body text-label-lg">Scheduled Payments</span></span>
+          </a>
+          <a href="../dispute-cases/DisputeCases.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar">
+            <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">gavel</span><span data-design-text-token="label-lg" class="font-body text-label-lg">Dispute Management</span></span>
+          </a>
+          <a href="../ai-assistant/AiAssistant.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar">
+            <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">smart_toy</span><span data-design-text-token="label-lg" class="font-body text-label-lg">AI Banking Assistant</span></span>
+          </a>
+          <a href="../reports-analytics/ReportsAnalytics.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar">
+            <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">bar_chart</span><span data-design-text-token="label-lg" class="font-body text-label-lg">Reports &amp; Analytics</span></span>
+          </a>
+          <a href="../user-management/UserManagement.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar">
+            <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">manage_accounts</span><span data-design-text-token="label-lg" class="font-body text-label-lg">User Management</span></span>
+          </a>
+          <a href="../integration-settings/IntegrationSettings.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar">
+            <span class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span><span data-design-text-token="label-lg" class="font-body text-label-lg">Settings</span></span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-sidebar-active">
+        <div class="flex items-center gap-gutter-sm px-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-emerald shrink-0" aria-hidden="true"></span>
+          <div class="min-w-0">
+            <p data-design-text-token="label-md" class="font-body text-label-md text-on-sidebar">Sahyadri Co-op Bank</p>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-sidebar-muted">CBS-SYNC • LIVE</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Topbar -->
+      <header class="sticky top-0 z-20 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div>
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+            <span data-design-text-token="label-md" class="font-body text-label-md">Approvals &amp; Requests</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md">/</span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">REQ-5510</span>
+          </nav>
+          <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Approval Details</h1>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="hidden xl:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">PROD-CORE-SYNC</span>
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-outline-variant">
+            <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">MC</span>
+            </div>
+            <div class="hidden sm:block">
+              <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Meera Chavan</p>
+              <p data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Authorized Checker</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg max-w-7xl w-full mx-auto">
+
+        <!-- Request Summary Header Banner -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">REQ-5510</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-warning-container bg-warning-container px-gutter-sm py-gutter-xs rounded-full">Pending Checker</span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-teal-container bg-teal-container px-gutter-sm py-gutter-xs rounded-full">High Value RTGS</span>
+            </div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Vendor Settlement — Kaveri Agro Exports Pvt Ltd</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Submitted by Aarav Kulkarni (Maker • Emp #FC-1042) on 26 Nov 2026, 14:12 IST</p>
+          </div>
+
+          <div class="flex flex-col items-end gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Transfer Amount</span>
+            <p data-design-text-token="display-lg" class="font-mono text-display-lg text-light-on-surface tabular-nums">₹5,00,000.00</p>
+          </div>
+        </section>
+
+        <!-- Maker-Checker Separation Notice -->
+        <div class="p-gutter-md rounded bg-teal-container/50 border border-teal-container flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-teal text-title-lg" aria-hidden="true">verified_user</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-teal-container">Maker–Checker separation enforced: Checker (Meera Chavan) is distinct from Maker (Aarav Kulkarni).</p>
+          </div>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-teal-container">DUAL-CONTROL PASS</span>
+        </div>
+
+        <!-- Split Details (8 cols left + 4 cols right) -->
+        <section class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left 8 cols: Transaction, Risk & Supporting Docs -->
+          <div class="xl:col-span-8 flex flex-col gap-gutter-lg">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Payment Instruction Details</h3>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <div>
+                  <p data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Source Account</p>
+                  <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface mt-gutter-xs">SAHYADRI-CA-00481920</p>
+                </div>
+                <div>
+                  <p data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Beneficiary Account &amp; IFSC</p>
+                  <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface mt-gutter-xs">50200048192011 • HDFC0001923</p>
+                </div>
+                <div>
+                  <p data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Transaction Reference</p>
+                  <p data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface mt-gutter-xs">RTGS-IN-20261126-8841</p>
+                </div>
+                <div>
+                  <p data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Purpose Code</p>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface mt-gutter-xs">Trade Invoice Settlement (#INV-9921)</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Risk Engine Assessment -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Risk Engine Pre-Check</h3>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-success-container bg-success-container px-gutter-sm py-gutter-xs rounded-full">Score: 14 / 100 (Low)</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+                <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant">
+                  <p data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Sanctions &amp; AML</p>
+                  <p data-design-text-token="label-lg" class="font-body text-label-lg text-on-success-container mt-gutter-xs">Cleared</p>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant">
+                  <p data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Beneficiary History</p>
+                  <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface mt-gutter-xs">12 prior payouts</p>
+                </div>
+                <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant">
+                  <p data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Daily Limit Check</p>
+                  <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface mt-gutter-xs">Within ₹25L cap</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Supporting Documents -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Supporting Documents</h3>
+              <div class="flex items-center justify-between p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">description</span>
+                  <div>
+                    <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Kaveri_Agro_Invoice_9921.pdf</p>
+                    <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">420 KB • Verified by Maker</p>
+                  </div>
+                </div>
+                <button type="button" class="text-light-primary hover:underline"><span data-design-text-token="label-lg" class="font-body text-label-lg">Preview</span></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 4 cols: Checker Decision & Timeline -->
+          <div class="xl:col-span-4 flex flex-col gap-gutter-lg">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Checker Decision</h3>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="checker-notes" data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Review Comments (Required for audit trail)</label>
+                <textarea id="checker-notes" rows="3" placeholder="Verify invoice #INV-9921 and approve RTGS release..." class="w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest p-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary"></textarea>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" class="flex-1 inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Approve</span>
+                </button>
+                <button type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-sm bg-light-error-container text-light-on-error-container hover:bg-light-error hover:text-light-on-error transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">cancel</span>
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Reject</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Approval Timeline</h3>
+              <ol class="flex flex-col gap-gutter-sm">
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-success text-title-md shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Created by Aarav Kulkarni</p>
+                    <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">26 Nov, 14:12 IST</p>
+                  </div>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-success text-title-md shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                  <div>
+                    <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Risk Engine pre-check passed</p>
+                    <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">26 Nov, 14:12 IST</p>
+                  </div>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-warning text-title-md shrink-0" aria-hidden="true">pending_actions</span>
+                  <div>
+                    <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Assigned to Checker</p>
+                    <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">Awaiting authorization</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+
+
+</body></html>

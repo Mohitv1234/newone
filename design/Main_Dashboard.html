@@ -1,0 +1,530 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overview — FinCore Enterprise Banking</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="95d6a74b7d56ae4b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sidebar': '#111827',
+        'on-sidebar': '#F9FAFB',
+        'sidebar-muted': '#9CA3AF',
+        'sidebar-active': '#1F2937',
+        'emerald': '#10B981',
+        'on-emerald': '#022C22',
+        'teal': '#0D9488',
+        'on-teal': '#1D1D1D',
+        'teal-container': '#CCFBF1',
+        'on-teal-container': '#115E59',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#92400E',
+        'light-primary': '#047857',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#065F46',
+        'light-on-primary-container': '#D1FAE5',
+        'light-secondary': '#0F766E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCFBF1',
+        'light-on-secondary-container': '#115E59',
+        'light-tertiary': '#111827',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1F2937',
+        'light-on-tertiary-container': '#F3F4F6',
+        'light-error': '#DC2626',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#991B1B',
+        'light-background': '#F5F7FA',
+        'light-on-background': '#111827',
+        'light-surface': '#F5F7FA',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F9FAFB',
+        'light-surface-container': '#F3F4F6',
+        'light-surface-container-high': '#E5E7EB',
+        'light-surface-container-highest': '#D1D5DB',
+        'light-on-surface': '#111827',
+        'light-surface-variant': '#E5E7EB',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#E5E7EB',
+        'light-inverse-surface': '#111827',
+        'light-inverse-on-surface': '#F9FAFB',
+        'light-inverse-primary': '#34D399',
+        'dark-primary': '#34D399',
+        'dark-on-primary': '#022C22',
+        'dark-primary-container': '#065F46',
+        'dark-on-primary-container': '#D1FAE5',
+        'dark-secondary': '#2DD4BF',
+        'dark-on-secondary': '#042F2E',
+        'dark-secondary-container': '#115E59',
+        'dark-on-secondary-container': '#CCFBF1',
+        'dark-tertiary': '#9CA3AF',
+        'dark-on-tertiary': '#111827',
+        'dark-tertiary-container': '#1F2937',
+        'dark-on-tertiary-container': '#F3F4F6',
+        'dark-error': '#FCA5A5',
+        'dark-on-error': '#7F1D1D',
+        'dark-error-container': '#991B1B',
+        'dark-on-error-container': '#FEE2E2',
+        'dark-background': '#0B0F19',
+        'dark-on-background': '#F9FAFB',
+        'dark-surface': '#0B0F19',
+        'dark-surface-dim': '#111827',
+        'dark-surface-bright': '#1F2937',
+        'dark-surface-container-lowest': '#111827',
+        'dark-surface-container-low': '#161E2E',
+        'dark-surface-container': '#1F2937',
+        'dark-surface-container-high': '#374151',
+        'dark-surface-container-highest': '#4B5563',
+        'dark-on-surface': '#F9FAFB',
+        'dark-surface-variant': '#374151',
+        'dark-on-surface-variant': '#A5ACB6',
+        'dark-outline': '#6B7280',
+        'dark-outline-variant': '#374151',
+        'dark-inverse-surface': '#F9FAFB',
+        'dark-inverse-on-surface': '#111827',
+        'dark-inverse-primary': '#047857',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '14px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '36px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['17px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex bg-light-surface">
+
+    <!-- Persistent Midnight Navy Sidebar (#111827) -->
+    <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 min-h-screen bg-sidebar text-on-sidebar justify-between">
+      <div class="flex flex-col gap-gutter-lg p-gutter-md">
+        <div class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-xs">
+          <div class="w-9 h-9 rounded bg-emerald text-on-emerald flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance</span>
+          </div>
+          <div>
+            <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-sidebar leading-none">FINCORE</p>
+            <p data-design-text-token="label-sm" class="font-body text-label-sm text-sidebar-muted mt-gutter-xs">Enterprise Ops</p>
+          </div>
+        </div>
+
+        <nav aria-label="Primary navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../main-dashboard/MainDashboard.html" aria-current="page" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded bg-sidebar-active text-on-sidebar border-l-2 border-emerald">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-emerald" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Overview</span>
+            </span>
+          </a>
+          <a href="../pending-approvals/PendingApprovals.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">verified_user</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Approvals &amp; Requests</span>
+            </span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm px-gutter-xs rounded-full bg-emerald text-on-emerald tabular-nums">14</span>
+          </a>
+          <a href="../risk-investigation/RiskInvestigation.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shield</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Transaction Risk</span>
+            </span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm px-gutter-xs rounded-full bg-light-error text-light-on-error tabular-nums">5</span>
+          </a>
+          <a href="../reconciliation-jobs/ReconciliationJobs.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">sync_alt</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Reconciliation</span>
+            </span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm px-gutter-xs rounded-full bg-sidebar-active text-on-sidebar tabular-nums">7</span>
+          </a>
+          <a href="../scheduled-payments/ScheduledPayments.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">schedule_send</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Scheduled Payments</span>
+            </span>
+          </a>
+          <a href="../dispute-cases/DisputeCases.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">gavel</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Dispute Management</span>
+            </span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm px-gutter-xs rounded-full bg-sidebar-active text-on-sidebar tabular-nums">8</span>
+          </a>
+          <a href="../ai-assistant/AiAssistant.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">smart_toy</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">AI Banking Assistant</span>
+            </span>
+          </a>
+          <a href="../reports-analytics/ReportsAnalytics.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">bar_chart</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Reports &amp; Analytics</span>
+            </span>
+          </a>
+          <a href="../user-management/UserManagement.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">manage_accounts</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">User Management</span>
+            </span>
+          </a>
+          <a href="../integration-settings/IntegrationSettings.html" class="flex items-center justify-between px-gutter-sm py-gutter-sm rounded text-sidebar-muted hover:bg-sidebar-active hover:text-on-sidebar transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Settings</span>
+            </span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-sidebar-active">
+        <div class="flex items-center gap-gutter-sm px-gutter-xs">
+          <span class="w-2 h-2 rounded-full bg-emerald shrink-0" aria-hidden="true"></span>
+          <div class="min-w-0">
+            <p data-design-text-token="label-md" class="font-body text-label-md text-on-sidebar">Sahyadri Co-op Bank</p>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-sidebar-muted">CBS-SYNC • LIVE</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Column -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Persistent White Topbar -->
+      <header class="sticky top-0 z-20 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <div>
+            <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+              <span data-design-text-token="label-md" class="font-body text-label-md">FinCore</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md">/</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface">Overview</span>
+            </nav>
+            <h1 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Operations Overview</h1>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="hidden xl:inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container">PROD-CORE-SYNC</span>
+
+          <div class="hidden md:flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant w-64">
+            <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">search</span>
+            <input type="search" aria-label="Global search" placeholder="Search TXN, IFSC, or case..." class="w-full bg-transparent border-none p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+          </div>
+
+          <button type="button" onclick="window.location.href=&#39;../notifications/NotificationsCenter.html&#39;" aria-label="Notifications" class="relative inline-flex items-center justify-center w-9 h-9 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+            <span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-light-error"></span>
+          </button>
+
+          <button type="button" aria-label="Help and documentation" class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">help_outline</span>
+          </button>
+
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-outline-variant">
+            <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">RV</span>
+            </div>
+            <div class="hidden sm:block">
+              <p data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Rohan Verma</p>
+              <p data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Bank Manager</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg max-w-7xl w-full mx-auto">
+
+        <!-- 6 Core KPI Cards -->
+        <section aria-label="Banking operations summary" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-gutter-md items-stretch">
+          <a href="../pending-approvals/PendingApprovals.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Transactions</span>
+              <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">payments</span>
+            </div>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">12,480</p>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-success-container bg-success-container px-gutter-sm py-gutter-xs rounded-full self-start tabular-nums">₹48.6 Cr today</span>
+          </a>
+
+          <a href="../pending-approvals/PendingApprovals.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Approvals</span>
+              <span class="material-symbols-outlined text-warning text-title-md" aria-hidden="true">verified_user</span>
+            </div>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">14</p>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-warning-container bg-warning-container px-gutter-sm py-gutter-xs rounded-full self-start tabular-nums">4 high-value</span>
+          </a>
+
+          <a href="../risk-investigation/RiskInvestigation.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Risk Alerts</span>
+              <span class="material-symbols-outlined text-light-error text-title-md" aria-hidden="true">shield</span>
+            </div>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">5</p>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-error-container bg-light-error-container px-gutter-sm py-gutter-xs rounded-full self-start tabular-nums">2 critical</span>
+          </a>
+
+          <a href="../reconciliation-jobs/ReconciliationJobs.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Exceptions</span>
+              <span class="material-symbols-outlined text-teal text-title-md" aria-hidden="true">sync_alt</span>
+            </div>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">7</p>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-teal-container bg-teal-container px-gutter-sm py-gutter-xs rounded-full self-start tabular-nums">98.6% matched</span>
+          </a>
+
+          <a href="../scheduled-payments/ScheduledPayments.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Scheduled</span>
+              <span class="material-symbols-outlined text-light-primary text-title-md" aria-hidden="true">schedule_send</span>
+            </div>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">86</p>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-surface-variant bg-light-surface-container px-gutter-sm py-gutter-xs rounded-full self-start tabular-nums">₹1.84 Cr today</span>
+          </a>
+
+          <a href="../dispute-cases/DisputeCases.html" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col justify-between gap-gutter-sm hover:border-light-primary transition-colors duration-state-change">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant">Open Disputes</span>
+              <span class="material-symbols-outlined text-warning text-title-md" aria-hidden="true">gavel</span>
+            </div>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">8</p>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-warning-container bg-warning-container px-gutter-sm py-gutter-xs rounded-full self-start tabular-nums">3 SLA due</span>
+          </a>
+        </section>
+
+        <!-- Row 2: Transaction Activity Chart + Priority Alerts -->
+        <section aria-label="Operational activity and priority alerts" class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg items-stretch">
+
+          <!-- Left 8 cols: Transaction & Approval Activity Chart -->
+          <div class="xl:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Transaction &amp; Approval Volume</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">RTGS, NEFT, and IMPS settlement volume across the last 7 days</p>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-success-container bg-success-container px-gutter-sm py-gutter-xs rounded-full">RTGS / NEFT</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-teal-container bg-teal-container px-gutter-sm py-gutter-xs rounded-full">IMPS / UPI</span>
+              </div>
+            </div>
+
+            <div class="w-full">
+              <svg viewBox="0 0 700 220" class="w-full h-56" role="img" aria-label="7-day transaction volume chart">
+                <line x1="48" y1="20" x2="680" y2="20" stroke="#E5E7EB" stroke-width="1"></line>
+                <line x1="48" y1="65" x2="680" y2="65" stroke="#E5E7EB" stroke-width="1"></line>
+                <line x1="48" y1="110" x2="680" y2="110" stroke="#E5E7EB" stroke-width="1"></line>
+                <line x1="48" y1="155" x2="680" y2="155" stroke="#E5E7EB" stroke-width="1"></line>
+                <line x1="48" y1="190" x2="680" y2="190" stroke="#D1D5DB" stroke-width="1"></line>
+
+                <text x="40" y="24" text-anchor="end" fill="#6B7280" font-family="JetBrains Mono, monospace" font-size="11">₹60Cr</text>
+                <text x="40" y="69" text-anchor="end" fill="#6B7280" font-family="JetBrains Mono, monospace" font-size="11">₹45Cr</text>
+                <text x="40" y="114" text-anchor="end" fill="#6B7280" font-family="JetBrains Mono, monospace" font-size="11">₹30Cr</text>
+                <text x="40" y="159" text-anchor="end" fill="#6B7280" font-family="JetBrains Mono, monospace" font-size="11">₹15Cr</text>
+                <text x="40" y="194" text-anchor="end" fill="#6B7280" font-family="JetBrains Mono, monospace" font-size="11">₹0</text>
+
+                <!-- Bars -->
+                <rect x="76" y="72" width="24" height="118" rx="4" fill="#047857"></rect>
+                <rect x="104" y="118" width="24" height="72" rx="4" fill="#0D9488"></rect>
+                <text x="102" y="210" text-anchor="middle" fill="#4B5563" font-family="Inter, sans-serif" font-size="12">20 Nov</text>
+
+                <rect x="166" y="54" width="24" height="136" rx="4" fill="#047857"></rect>
+                <rect x="194" y="108" width="24" height="82" rx="4" fill="#0D9488"></rect>
+                <text x="192" y="210" text-anchor="middle" fill="#4B5563" font-family="Inter, sans-serif" font-size="12">21 Nov</text>
+
+                <rect x="256" y="62" width="24" height="128" rx="4" fill="#047857"></rect>
+                <rect x="284" y="114" width="24" height="76" rx="4" fill="#0D9488"></rect>
+                <text x="282" y="210" text-anchor="middle" fill="#4B5563" font-family="Inter, sans-serif" font-size="12">22 Nov</text>
+
+                <rect x="346" y="42" width="24" height="148" rx="4" fill="#047857"></rect>
+                <rect x="374" y="96" width="24" height="94" rx="4" fill="#0D9488"></rect>
+                <text x="372" y="210" text-anchor="middle" fill="#4B5563" font-family="Inter, sans-serif" font-size="12">23 Nov</text>
+
+                <rect x="436" y="48" width="24" height="142" rx="4" fill="#047857"></rect>
+                <rect x="464" y="102" width="24" height="88" rx="4" fill="#0D9488"></rect>
+                <text x="462" y="210" text-anchor="middle" fill="#4B5563" font-family="Inter, sans-serif" font-size="12">24 Nov</text>
+
+                <rect x="526" y="38" width="24" height="152" rx="4" fill="#047857"></rect>
+                <rect x="554" y="92" width="24" height="98" rx="4" fill="#0D9488"></rect>
+                <text x="552" y="210" text-anchor="middle" fill="#4B5563" font-family="Inter, sans-serif" font-size="12">25 Nov</text>
+
+                <rect x="616" y="32" width="24" height="158" rx="4" fill="#10B981"></rect>
+                <rect x="644" y="88" width="24" height="102" rx="4" fill="#0D9488"></rect>
+                <text x="642" y="210" text-anchor="middle" fill="#111827" font-weight="600" font-family="Inter, sans-serif" font-size="12">Today</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Right 4 cols: Live Operational Alerts -->
+          <div class="xl:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Priority Alerts</h2>
+              <a href="../notifications/NotificationsCenter.html" data-design-text-token="label-lg" class="font-body text-label-lg text-light-primary hover:underline">View all</a>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="p-gutter-md rounded bg-light-error-container/40 border border-light-error-container flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-error-container">Critical Risk • RSK-9042</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">4m ago</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Rapid split-transfer velocity (₹9,80,000) flagged on A/C SBIN0004812.</p>
+              </div>
+
+              <div class="p-gutter-md rounded bg-warning-container/40 border border-warning-container flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-warning-container">Maker–Checker • REQ-5510</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">12m ago</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">₹5,00,000 RTGS vendor settlement awaiting Checker sign-off.</p>
+              </div>
+
+              <div class="p-gutter-md rounded bg-teal-container/40 border border-teal-container flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-teal-container">Reconciliation • JOB-1126</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">28m ago</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">7 NPCI settlement mismatches isolated for officer review.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Row 3: Recent Operational Activity Table -->
+        <section aria-label="Recent operational activity" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Recent Operational Activity</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Latest approvals, risk reviews, and automated batch executions</p>
+            </div>
+            <button type="button" onclick="window.location.href=&#39;../create-request/CreateRequest.html&#39;" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Create request</span>
+            </button>
+          </div>
+
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-y border-light-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Reference</span></th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Module</span></th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Initiator</span></th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant text-right"><span data-design-text-token="label-md" class="font-body text-label-md">Amount</span></th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant"><span data-design-text-token="label-md" class="font-body text-label-md">Status</span></th>
+                  <th scope="col" class="px-gutter-md py-gutter-sm text-light-on-surface-variant text-right"><span data-design-text-token="label-md" class="font-body text-label-md">Action</span></th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">REQ-5510</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Maker–Checker RTGS</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Aarav Kulkarni (Maker)</span></td>
+                  <td class="px-gutter-md py-gutter-md text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">₹5,00,000.00</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="label-sm" class="font-body text-label-sm text-on-warning-container bg-warning-container px-gutter-sm py-gutter-xs rounded-full">Pending</span></td>
+                  <td class="px-gutter-md py-gutter-md text-right"><a href="../approval-details/ApprovalDetails.html" class="text-light-primary hover:underline"><span data-design-text-token="label-lg" class="font-body text-label-lg">Review</span></a></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">RSK-9042</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Transaction Risk</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Risk Engine (Rule #04)</span></td>
+                  <td class="px-gutter-md py-gutter-md text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">₹9,80,000.00</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="label-sm" class="font-body text-label-sm text-light-on-error-container bg-light-error-container px-gutter-sm py-gutter-xs rounded-full">Critical</span></td>
+                  <td class="px-gutter-md py-gutter-md text-right"><a href="../risk-investigation/RiskInvestigation.html" class="text-light-primary hover:underline"><span data-design-text-token="label-lg" class="font-body text-label-lg">Investigate</span></a></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">SCH-3318</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Scheduled Payout</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ananya Chatterjee</span></td>
+                  <td class="px-gutter-md py-gutter-md text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">₹2,45,000.00</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="label-sm" class="font-body text-label-sm text-on-success-container bg-success-container px-gutter-sm py-gutter-xs rounded-full">Executed</span></td>
+                  <td class="px-gutter-md py-gutter-md text-right"><a href="../scheduled-payments/ScheduledPayments.html" class="text-light-primary hover:underline"><span data-design-text-token="label-lg" class="font-body text-label-lg">View</span></a></td>
+                </tr>
+                <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface">DSP-2041</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Dispute Case</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Priya Nair (Dispute)</span></td>
+                  <td class="px-gutter-md py-gutter-md text-right"><span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">₹32,500.00</span></td>
+                  <td class="px-gutter-md py-gutter-md"><span data-design-text-token="label-sm" class="font-body text-label-sm text-on-teal-container bg-teal-container px-gutter-sm py-gutter-xs rounded-full">Assigned</span></td>
+                  <td class="px-gutter-md py-gutter-md text-right"><a href="../dispute-details/DisputeDetails.html" class="text-light-primary hover:underline"><span data-design-text-token="label-lg" class="font-body text-label-lg">Open</span></a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+
+
+</body></html>

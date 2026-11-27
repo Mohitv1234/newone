@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sidebar: #111827;
+  --color-on-sidebar: #F9FAFB;
+  --color-sidebar-muted: #9CA3AF;
+  --color-sidebar-active: #1F2937;
+
+  --color-emerald: #10B981;
+  --color-on-emerald: #022C22;
+  --color-teal: #0D9488;
+  --color-teal-container: #CCFBF1;
+  --color-on-teal-container: #115E59;
+
+  --color-success: #059669;
+  --color-success-container: #D1FAE5;
+  --color-on-success-container: #065F46;
+
+  --color-warning: #B45309;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #92400E;
+
+  --color-primary: #047857;
+  --color-primary-container: #065F46;
+  --color-on-primary: #FFFFFF;
+
+  --color-error: #DC2626;
+  --color-error-container: #FEE2E2;
+  --color-on-error-container: #991B1B;
+
+  --color-surface: #F5F7FA;
+  --color-surface-card: #FFFFFF;
+  --color-surface-low: #F9FAFB;
+  --color-surface-muted: #F3F4F6;
+  --color-surface-high: #E5E7EB;
+  --color-border: #E5E7EB;
+  --color-border-strong: #D1D5DB;
+
+  --color-ink: #111827;
+  --color-ink-muted: #4B5563;
+  --color-ink-subtle: #6B7280;
+
+  --font-headline: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-headline);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

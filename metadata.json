@@ -1,0 +1,6 @@
+{
+  "name": "FinCore Enterprise Banking",
+  "description": "Enterprise banking operations portal for Maker-Checker approvals, transaction risk investigation, automated reconciliation, scheduled payouts, dispute management, and Gemini-powered banking assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
